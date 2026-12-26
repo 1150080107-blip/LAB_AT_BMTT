@@ -1,0 +1,30 @@
+# Cấu hình mặc định cho transparency log (DT109).
+# File này được đọc ở các giai đoạn sau. Giai đoạn 0 chưa dùng tới.
+
+project:
+  name: "Provenance Transparency Log"
+  version: "0.0.1"
+
+crypto:
+  # Baseline: RSA-2048 với PSS. Biến thể: Ed25519.
+  baseline_algorithm: "rsa-pss-sha256"
+  variant_algorithm: "ed25519"
+  rsa_key_size: 2048
+
+merkle:
+  # RFC 6962 conventions (domain separation between leaf and internal node).
+  hash_algorithm: "sha256"
+  leaf_prefix: "00"   # 0x00 byte
+  node_prefix: "01"   # 0x01 byte
+
+log:
+  storage_format: "jsonl"
+  entries_file: "data/log.jsonl"
+
+experiments:
+  # Bắt đầu nhỏ rồi tăng. KHÔNG tự tạo số liệu — chạy thật mới có kết quả.
+  scales: [100, 1000, 10000]
+  repetitions: 5
+  input_seed: 42       # cố định để dữ liệu đầu vào tái lập được
+  output_dir: "data/results"
+  logs_dir: "logs"

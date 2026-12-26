@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="560" height="360" fill="#ffffff"/>
+  <text x="280" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Kich thuoc Proof (byte) theo so ban ghi n</text>
+  <text x="280" y="44" text-anchor="middle" font-size="11" fill="#64748b">Chay that 3 lan, std = 0 (on dinh tuyet doi)</text>
+  <!-- axes -->
+  <line x1="70" y1="55" x2="70" y2="285" stroke="#475569" stroke-width="1.5"/>
+  <line x1="70" y1="285" x2="520" y2="285" stroke="#475569" stroke-width="1.5"/>
+  <!-- y gridlines 0,100,200,300,400,500 ; y(v)=285-v/500*220 -->
+  <g font-size="11" fill="#64748b" text-anchor="end">
+    <text x="62" y="289">0</text>
+    <text x="62" y="245">100</text>
+    <text x="62" y="201">200</text>
+    <text x="62" y="157">300</text>
+    <text x="62" y="113">400</text>
+    <text x="62" y="69">500</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="70" y1="245" x2="520" y2="245"/>
+    <line x1="70" y1="201" x2="520" y2="201"/>
+    <line x1="70" y1="157" x2="520" y2="157"/>
+    <line x1="70" y1="113" x2="520" y2="113"/>
+  </g>
+  <!-- bars: inc=blue, con=orange ; y(v)=285-v/500*220 -->
+  <!-- n=100: inc=219.2 h=96.4 y=188.6; con=224 h=98.6 y=186.4 -->
+  <rect x="101" y="189" width="28" height="96" fill="#2563eb" rx="2"/>
+  <rect x="135" y="186" width="28" height="99" fill="#f59e0b" rx="2"/>
+  <!-- n=1000: inc=316.8 h=139.4 y=145.6; con=307.2 h=135.2 y=149.8 -->
+  <rect x="256" y="146" width="28" height="139" fill="#2563eb" rx="2"/>
+  <rect x="290" y="150" width="28" height="135" fill="#f59e0b" rx="2"/>
+  <!-- n=10000: inc=428.8 h=188.7 y=96.3; con=390.4 h=171.8 y=113.2 -->
+  <rect x="411" y="96" width="28" height="189" fill="#2563eb" rx="2"/>
+  <rect x="445" y="113" width="28" height="172" fill="#f59e0b" rx="2"/>
+  <!-- value labels -->
+  <g font-size="10" fill="#0f172a" text-anchor="middle">
+    <text x="115" y="184">219</text><text x="149" y="181">224</text>
+    <text x="270" y="141">317</text><text x="304" y="145">307</text>
+    <text x="425" y="91">429</text><text x="459" y="108">390</text>
+  </g>
+  <!-- x labels -->
+  <g font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="135" y="304">n = 100</text>
+    <text x="290" y="304">n = 1,000</text>
+    <text x="445" y="304">n = 10,000</text>
+  </g>
+  <text x="280" y="326" text-anchor="middle" font-size="11" fill="#64748b">Tang theo O(log n): 100->219B, 1000->317B, 10000->429B</text>
+  <!-- legend -->
+  <rect x="155" y="342" width="12" height="11" fill="#2563eb"/>
+  <text x="173" y="352" font-size="11" fill="#374151">Inclusion proof</text>
+  <rect x="295" y="342" width="12" height="11" fill="#f59e0b"/>
+  <text x="313" y="352" font-size="11" fill="#374151">Consistency proof</text>
+</svg>

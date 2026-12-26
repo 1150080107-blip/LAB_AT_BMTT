@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="420" height="320" fill="#ffffff"/>
+  <text x="210" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Kich thuoc chu ky (byte)</text>
+  <text x="210" y="44" text-anchor="middle" font-size="11" fill="#64748b">RSA-2048 PSS vs Ed25519 - std = 0</text>
+  <!-- axes -->
+  <line x1="60" y1="55" x2="60" y2="258" stroke="#475569" stroke-width="1.5"/>
+  <line x1="60" y1="258" x2="380" y2="258" stroke="#475569" stroke-width="1.5"/>
+  <!-- y 0,100,200,300; y(v)=258-v/300*190 -->
+  <g font-size="11" fill="#64748b" text-anchor="end">
+    <text x="52" y="262">0</text>
+    <text x="52" y="199">100</text>
+    <text x="52" y="136">200</text>
+    <text x="52" y="73">300</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="60" y1="199" x2="380" y2="199"/>
+    <line x1="60" y1="136" x2="380" y2="136"/>
+    <line x1="60" y1="73" x2="380" y2="73"/>
+  </g>
+  <!-- RSA 256 -> h=161.9 y=96.1 -->
+  <rect x="100" y="96" width="80" height="162" fill="#2563eb" rx="3"/>
+  <text x="140" y="90" text-anchor="middle" font-size="14" fill="#0f172a" font-weight="bold">256 byte</text>
+  <text x="140" y="278" text-anchor="middle" font-size="12" fill="#0f172a">RSA-2048 PSS</text>
+  <!-- Ed25519 64 -> h=40.5 y=217.5 -->
+  <rect x="250" y="218" width="80" height="40" fill="#f59e0b" rx="3"/>
+  <text x="290" y="212" text-anchor="middle" font-size="14" fill="#0f172a" font-weight="bold">64 byte</text>
+  <text x="290" y="278" text-anchor="middle" font-size="12" fill="#0f172a">Ed25519</text>
+  <!-- annotation -->
+  <text x="210" y="300" text-anchor="middle" font-size="12" fill="#64748b">Ed25519 nho hon 4x  |  Ki nhanh hon ~5-7x</text>
+</svg>

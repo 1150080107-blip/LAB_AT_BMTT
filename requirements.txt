@@ -1,0 +1,17 @@
+# Dependencies for DT109 Provenance Transparency Log project
+# Python 3.11+ recommended (tested on 3.13.2 via `py` launcher on Windows)
+# All versions pinned for reproducibility.
+
+# Cryptography: SHA-256 is in stdlib (hashlib); this lib provides RSA-2048 (PSS)
+# and Ed25519 signing + key serialization.
+cryptography==43.0.1
+
+# Config file parsing (config/default.yaml).
+PyYAML==6.0.2
+
+# Testing.
+pytest==8.3.3
+pytest-cov==5.0.0
+
+# Optional (later stages): property-based testing.
+# hypothesis==6.112.0

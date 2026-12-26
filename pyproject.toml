@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provenance-log"
+version = "0.0.1"
+description = "Software provenance transparency log (RFC 6962-style) — DT109 course project (ATBMMT)."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+# Make `src` importable without `pip install -e .` (simplest for beginners).
+pythonpath = ["src"]
+addopts = "-ra --strict-markers --strict-config"
+markers = [
+    "smoke: import/smoke tests (Stage 0)",
+    "unit: unit tests for individual modules",
+    "integration: integration tests across modules",
+    "tamper: tamper/forgery detection tests",
+]
